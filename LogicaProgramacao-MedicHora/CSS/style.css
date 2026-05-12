@@ -1,0 +1,122 @@
+body {
+            background-color: rgb(183, 206, 255);
+        }
+
+    
+
+form {
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 0px;
+    padding: 20px;
+
+    background-color: rgb(235, 235, 235);
+    border-radius: 0px;
+    box-shadow: 0px 4px 10px rgb(63, 140, 255);
+
+    font-family: Georgia, 'Georgia', Times, serif;
+}
+
+
+
+.campo1,
+.campo2 {
+    display: flex;
+    gap: 15px;
+}
+
+.campo1 {
+    margin-bottom: 120px;
+}
+
+.campo2 {
+    margin-bottom: 200px;
+}
+
+
+
+.campo1 div,
+.campo2 div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+
+
+.campo textarea {
+    width: 90%;
+    height: 100px;
+    resize: none;
+    margin-left: 20px;
+}
+
+
+
+.btn_enviar {
+    width: 100%;
+    padding: 15px;
+
+    background-color: rgb(6, 29, 230);
+    color: aliceblue;
+
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    font-family: Georgia, 'Georgia', Times, serif;
+    
+
+}
+
+.btn_enviar:hover {
+    background-color: rgb(156, 156, 156);
+}
+
+.btn_enviar a {
+    text-decoration: none;
+    color: white;
+}
+
+    .container {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            max-width: 800px;
+            margin: 30px;
+            padding: 5px;
+            flex-wrap: wrap;
+        }
+
+        .container img {
+            width: 40px;
+            height: auto;
+            margin-right: 10px;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .cabecalho {
+            background-color: rgb(109, 196, 255);
+            border-radius: 10px;
+            color: white;
+        }

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>MedicHora</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="img/iconpill.png" type="image/png">
+</head>
+
+<body>
+
+    <!-- Cabecalho -->
+    <div class="cabecalho">
+        <div class="container">
+            <img src="img/iconpill.png" alt="">
+            <h1>Calculadora de Dosagem Diária</h1>
+            <h2>Preencha as informações abaixo para calcular sua dosagem</h2>
+        </div>
+    </div>
+
+    <!-- usuario, email, data -->
+    <form action="#" method="POST" class="form-contato">
+            
+        <div class="campo1">
+            <div>
+                <label for="nome">Nome do usuário</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+            </div>
+
+            <div>
+                <label for="email">E-mail</label>
+                <input type="email" name="email" id="email" placeholder="exemplo@email.com" required>
+            </div>
+
+            <div>
+                <label for="data">Data</label>
+                <!-- CORRIGIDO: adicionado id -->
+                <input type="date" id="data">
+            </div>
+        </div>
+
+        <!-- Medicamento -->
+        <div class="cabecalho">
+            <div class="container">
+                <img src="img/pharma.png" alt="">
+                <h3>Medicamento</h3>
+            </div>
+        </div>
+
+        <div class="campo1">
+            <div>
+                <label for="medicamento">Nome do medicamento</label><br>
+                <!-- CORRIGIDO: id errado -->
+                <input type="text" name="medicamento" id="medicamento" placeholder="Digite o nome do medicamento" required>
+            </div>
+
+            <label for="medicamento_padrao">
+                Selecionar medicamento padrão<br>
+                <small>
+                    <i>Usar um medicamento pré-definido</i>
+                </small>
+                <input type="checkbox" name="medicamento_padrao">
+            </label>
+        </div>
+
+        <!-- Dosagem -->
+        <div class="cabecalho">
+            <div class="container">
+                <img src="img/dose.png" alt="">
+                <h3>Dosagem</h3>
+            </div>
+        </div>
+
+        <label>Selecione a dosagem (mg)</label>
+
+        <div class="campo1">
+            <!-- CORRIGIDO: ids não podem começar com número -->
+            <input type="radio" id="dose250" name="dosagem" value="250">
+            <label for="dose250">250 mg</label>
+
+            <input type="radio" id="dose500" name="dosagem" value="500" checked>
+            <label for="dose500">500 mg</label>
+
+            <input type="radio" id="dose750" name="dosagem" value="750">
+            <label for="dose750">750 mg</label>
+
+            <div>
+                <label for="doses">Quantidade de doses por dia</label>
+                <input type="number" name="doses" id="doses" placeholder="Doses por dia" required>
+                <small>
+                    <i>Número de vezes que você tomará por dia</i>
+                </small>
+            </div>
+        </div>
+
+        <!-- botao -->
+        <div class="btn_calcular">
+            <button type="submit" class="btn_enviar">
+                <b>Calcular dosagem diária</b>
+            </button>
+        </div>
+
+    </form>
+
+    <script src="js/app.js"></script>
+    <script src="js/logic.js"></script>
+    
+</body>
+</html>
