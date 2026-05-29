@@ -1,8 +1,23 @@
+const form = document.getElementById("form");
+
 const inputNome = document.getElementById("nome");
 const inputEmail = document.getElementById("email");
 const inputMedicamento = document.getElementById("medicamento");
 const inputData = document.getElementById("data");
 const inputQtd = document.getElementsById("qtd-dosagem");
+const dosagem - document.querySelectorAll('input[name=dosagem]');
+
+// 1 forma para percorrer a lista
+for (i = 0; i < dosagem.length(); i++) {
+
+}
+    
+    
+
+const btnReset = document.getElementById("click", resetar);
+const btnSalvar = document.createElement("button");
+btnSalvar.textContent = "Salvar";
+form.appendChild(btnSalvar);
 
 const keyNome = "mh-nome";
 const keyEmail = "mh-email";
@@ -37,6 +52,7 @@ inputEmail.addEventListener("input", salvarEmail);
 inputMedicamento.addEventListener("input", salvarMedicamento);
 inputData.addEventListener("change", salvarData);
 inputQtd.addEventListener("change", salvarQtd);
+btnReset.addEventListener("click", resetar);
 
 function carregarDados() {
     const nomeSalvo = localStorage.getItem("mh-nome");
@@ -71,7 +87,8 @@ function carregarDados() {
 
 function resetar() {
     localStorage.clear();
+    carregarDados();
 }
-
+// resetar()/
 carregarDados();
 
